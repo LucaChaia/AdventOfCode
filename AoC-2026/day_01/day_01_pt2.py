@@ -13,8 +13,8 @@ with open(text_file, "r") as file:
     for key in num_dict:
         for i in range(least_len):
             if least_nums[i] is None or num_dict[key] < num_dict[least_nums[i]]:
-                for j in range(i, least_len-1):
-                    least_nums[j+1] = least_nums[j]
+                for j in range(least_len-1, i, -1):
+                    least_nums[j] = least_nums[j-1]
                 least_nums[i] = key
                 break
     print(least_nums)
