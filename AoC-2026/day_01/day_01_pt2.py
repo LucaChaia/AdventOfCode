@@ -20,7 +20,5 @@ with open(text_file, "r") as file:
     print(least_nums)
     mult = 1
     for least_num in least_nums:
-        print(least_num)
-        print(num_dict[least_num])
         mult*=least_num
     print(mult)
